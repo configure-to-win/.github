@@ -25,4 +25,12 @@ Assess whether a manufacturing quote process needs cost-estimating software, pro
 - [Download the Excel requirements matrix](https://github.com/configure-to-win/manufacturing-software-decision-tool/releases/latest)
 - [Use the online decision tool](https://configure.win/resources/manufacturing-software-decision-tool)
 
+### [CPQ Metrics & KPI Dictionary](https://github.com/configure-to-win/cpq-metrics-kpi-dictionary)
+
+Standardise how quote speed, approval efficiency, commercial control, quote quality and commercial outcomes are defined, calculated and implemented.
+
+- [Download the latest dictionary release](https://github.com/configure-to-win/cpq-metrics-kpi-dictionary/releases/latest)
+- [Explore the CPQ metrics resource](https://configure.win/resources/cpq-metrics)
+- [Explore the machine-readable dataset on Kaggle](https://www.kaggle.com/datasets/configuretowin/cpq-metrics-and-kpi-dictionary-for-b2b-quoting)
+
 Visit [Configure to WIN](https://configure.win/) for online tools, methodologies and commercial quote-control software.
