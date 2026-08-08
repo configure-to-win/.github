@@ -25,6 +25,14 @@ Assess whether a manufacturing quote process needs cost-estimating software, pro
 - [Download the Excel requirements matrix](https://github.com/configure-to-win/manufacturing-software-decision-tool/releases/latest)
 - [Use the online decision tool](https://configure.win/resources/manufacturing-software-decision-tool)
 
+### [B2B Quote Approval Workflow Template](https://github.com/configure-to-win/b2b-quote-approval-workflow-template)
+
+Document approval rules, decision authority, sequential and parallel routing, reapproval, SLA, escalation and workflow test scenarios for B2B quotes.
+
+- [Download the Excel workflow template](https://github.com/configure-to-win/b2b-quote-approval-workflow-template/releases/latest)
+- [Use the online workflow planner](https://configure.win/resources/quote-approval-workflow-template)
+- [Read the quote approval workflow guide](https://configure.win/resources/quote-approval-workflow)
+
 ### [CPQ Metrics & KPI Dictionary](https://github.com/configure-to-win/cpq-metrics-kpi-dictionary)
 
 Standardise how quote speed, approval efficiency, commercial control, quote quality and commercial outcomes are defined, calculated and implemented.
