@@ -41,4 +41,12 @@ Standardise how quote speed, approval efficiency, commercial control, quote qual
 - [Explore the CPQ metrics resource](https://configure.win/resources/cpq-metrics)
 - [Explore the machine-readable dataset on Kaggle](https://www.kaggle.com/datasets/configuretowin/cpq-metrics-and-kpi-dictionary-for-b2b-quoting)
 
+### [CPQ Requirements Assessment Matrix](https://github.com/configure-to-win/cpq-requirements-assessment-matrix)
+
+Assess CPQ requirement intensity, define system boundaries and translate workshop decisions into a prioritised, evidence-based requirements matrix.
+
+- [Download the Excel assessment and requirements matrix](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
+- [Use the interactive CPQ requirements assessment](https://configure.win/resources/cpq-requirements-assessment)
+- [Read about CPQ software for complex B2B products](https://configure.win/cpq-software-for-complex-products)
+
 Visit [Configure to WIN](https://configure.win/) for online tools, methodologies and commercial quote-control software.
