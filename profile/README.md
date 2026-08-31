@@ -18,6 +18,14 @@ Model how list price becomes invoice price, pocket price and pocket margin after
 - [Download the Excel price waterfall template](https://github.com/configure-to-win/b2b-price-waterfall-calculator/releases/latest)
 - [Use the online calculator](https://configure.win/resources/price-waterfall-calculator)
 
+### [B2B Pricing Execution Maturity Assessment](https://github.com/configure-to-win/b2b-pricing-execution-maturity-assessment)
+
+Assess six dimensions of pricing execution maturity in B2B quoting, compare current and target states and identify practical improvement priorities without calculating an overall maturity score.
+
+* [Download the Excel pricing maturity assessment](https://github.com/configure-to-win/b2b-pricing-execution-maturity-assessment/releases/latest)
+* [Explore the pricing maturity assessment resource](https://configure.win/resources/pricing-maturity-assessment)
+* [Complete the full Quote Performance Scan](https://configure.win/quote-performance-scan)
+
 ### [Manufacturing Software Decision Tool](https://github.com/configure-to-win/manufacturing-software-decision-tool)
 
 Assess whether a manufacturing quote process needs cost-estimating software, product configuration, commercial quote control or a connected combination of systems.
