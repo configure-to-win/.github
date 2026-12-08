@@ -1,8 +1,12 @@
 # Configure to WIN
 
-Free tools and practical resources for B2B quote control, pricing governance and commercial decision-making.
+[Configure to WIN](https://configure.win/) is configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-## Tools
+Build your own pricing calculation models and use the results to validate quotes and determine which approvals are required. Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing).
+
+## Free tools and resources
+
+Use these calculators, templates, and assessments to evaluate how your team prices, validates, and approves B2B quotes.
 
 ### [Quote Turnaround Time Calculator](https://github.com/configure-to-win/quote-turnaround-time-calculator-excel)
 
@@ -55,6 +59,3 @@ Assess CPQ requirement intensity, define system boundaries and translate worksho
 
 - [Download the Excel assessment and requirements matrix](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
 - [Use the interactive CPQ requirements assessment](https://configure.win/resources/cpq-requirements-assessment)
-- [Read about CPQ software for complex B2B products](https://configure.win/cpq-software-for-complex-products)
-
-Visit [Configure to WIN](https://configure.win/) for online tools, methodologies and commercial quote-control software.
